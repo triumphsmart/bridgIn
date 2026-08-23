@@ -1,0 +1,6 @@
+{
+  "name": "BRIDG'N",
+  "description": "Modern Capital, Seamlessly Bridged. Production-grade multi-currency fintech platform for Nigerian professionals and global commerce with immutable double-entry ledger, multi-currency accounts (NGN, USD, GBP, EUR), bank linking, and instant conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
